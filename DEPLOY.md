@@ -2,12 +2,20 @@
 
 ## Recommended: Vercel (one click)
 
+**One-click import URL** (signs you into Vercel and pre-selects this repo):
+
+https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fkoinod%2Fkoino-recruit&project-name=koino-recruit&repository-name=koino-recruit
+
+Or manually:
+
 1. Visit https://vercel.com/new
 2. Choose team **koino-capital** (`team_pJvMbbxEvFNZ3l8qXG3PEsGT`)
 3. Import `koinod/koino-recruit`
 4. Framework preset: **Next.js** (auto-detected)
 5. Add env vars from `.env.example` (paste everything you want; missing ones gracefully no-op)
 6. Click **Deploy**
+
+> **Why no autonomous deploy from this session:** the Vercel MCP `deploy_to_vercel` tool only emits guidance ("run `vercel deploy`"); the `vercel` CLI isn't installed and there's no `VERCEL_TOKEN` in this environment. One-click import in the browser takes ~30 seconds and is the safer path anyway because it lets you set env vars before first build.
 
 The site goes live at `https://koino-recruit.vercel.app`. Bind a custom domain
 (`careers.koinocapital.com` or `join.koinocapital.com`) under Project Settings →
