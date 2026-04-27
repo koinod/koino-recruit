@@ -23,7 +23,7 @@ html, body {
     @apply inline-flex items-center justify-center gap-2 rounded-md bg-accent px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-500 focus:outline-none focus:ring-2 focus:ring-accent/60;
   }
   .btn-gold {
-    @apply inline-flex items-center justify-center gap-2 rounded-md bg-gold px-6 py-3 text-base font-semibold text-base-900 text-black transition hover:bg-gold-soft focus:outline-none focus:ring-2 focus:ring-gold/60;
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-gold px-6 py-3 text-base font-semibold text-black transition hover:bg-[color:theme(colors.gold.soft)] focus:outline-none focus:ring-2 focus:ring-gold/60;
   }
   .btn-ghost {
     @apply inline-flex items-center justify-center gap-2 rounded-md border border-line px-5 py-3 text-sm font-semibold text-ink/90 transition hover:border-gold/60 hover:text-gold;
